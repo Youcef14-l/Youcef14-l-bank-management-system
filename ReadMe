@@ -1,0 +1,61 @@
+## 1. Project Overview
+BankServices is a web-based bank management application designed to manage customers, bank accounts, and financial transactions. It provides a secure interface with role-based access control (RBAC), ensuring that each employee can access only the features authorized for their role.
+
+## 2. Technologies Used
+- **Frontend:** React, Tailwind CSS, Vite
+- **Backend:** Node.js, Express.js
+- **Database:** PostgreSQL (Supabase)
+- **ORM:** Prisma
+- **Authentication:** JWT and bcrypt
+- **Validation:** Zod
+
+## 3. Main Features
+- User authentication (Login / Logout).
+- Role-based access control and permissions.
+- Customer management.
+- Bank account management.
+- Deposits and withdrawals.
+- Money transfers between accounts.
+- Transaction history.
+- Audit logging and operation tracking.
+- Input validation and error handling.
+
+## 4. User Roles
+The application supports five roles:
+- **Caissier:** Handles deposits, withdrawals, and financial operations.
+- **Chargé de clientèle:** Manages customer information and accounts.
+- **Directeur d'agence:** Supervises agency activities.
+- **Contrôleur / Auditeur:** Monitors and audits operations.
+- **Administrateur:** Manages users, roles, and permissions.
+
+## 5. How to Run the Application
+
+### Backend
+```bash
+cd backend
+npm install
+npx prisma generate
+npm run dev
+```
+
+### Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+``` 
+### Les compte pour tester 
+admin@bankservices.dz 
+admin1234
+
+cashier.test@bank.com  
+cashier.test1 
+
+controller.test@bank.com
+controller.test1 
+
+mohamed.customer@example.com
+mohamed.customer1 
+
+director.test@bank.com
+director.test1
